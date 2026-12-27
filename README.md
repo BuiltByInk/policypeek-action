@@ -7,6 +7,9 @@
 Finds the AI vendors a repo uses, marks the ones a pull request adds, and fails the build when a vendor's
 published data policy breaks your rules.
 
+Powered by [PolicyPeek](https://getpolicypeek.com/) — browse the [AI tool privacy catalog](https://getpolicypeek.com/tools/)
+or see the [MCP server, CLI and API docs](https://getpolicypeek.com/developers/).
+
 
 ## Quick start: check pull requests
 
@@ -146,9 +149,17 @@ Preset names describe strictness. Passing one is not a legal finding.
 - **Versions.** `@v1` gets updates, including newer bundled catalogs. For a fixed version, use a full commit SHA.
 - **Runners.** It runs on Node 24, which GitHub-hosted runners include. Keep self-hosted runners up to date.
 
+## Add a badge to your README
+
+Let contributors know pull requests check AI vendor data policies:
+
+```markdown
+[![AI vendor policies checked by PolicyPeek](https://img.shields.io/badge/AI%20policies-checked%20by%20PolicyPeek-16a34a)](https://getpolicypeek.com/)
+```
+
 Results come from what vendors publish. Informational only, not legal advice.
 
 This repo holds released builds. The source and the issue tracker are at
-[BuiltByInk/PolicyPeek](https://github.com/BuiltByInk/PolicyPeek).
+[BuiltByInk/PolicyPeek](https://github.com/BuiltByInk/PolicyPeek). See [getpolicypeek.com](https://getpolicypeek.com/) for the live catalog.
 
 [MIT licence](LICENSE)

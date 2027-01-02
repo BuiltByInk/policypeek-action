@@ -92,6 +92,7 @@ To keep the file somewhere else, point to it:
 
 ```yaml
       - uses: BuiltByInk/policypeek-action@v1
+        with:
           config: .github/policypeek.json
 ```
 
